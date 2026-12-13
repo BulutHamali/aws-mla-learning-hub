@@ -13,6 +13,7 @@ This repository combines 28 concise topic guides with a repeatable learning syst
 |---|---|---|
 | 6–8 weeks | [Six-week learning plan](learning-paths/6-week-plan.md) | Learn → recall → scenario → review |
 | 2–3 weeks | [Topic index](topic-guides/00-README.md) | Prioritize data prep, SageMaker training/inference, Bedrock, and monitoring |
+| The last six days | [Six-day final review](learning-paths/6-day-final-review.md) | GenAI layer, data prep, timed practice, then exam traps |
 | A few days | [Decision guide](decision-guides/README.md) | Practice the service choices you are most likely to confuse |
 | An exam booked | [Progress tracker](CHECKLIST.md) | Turn every missed question into a named weak area |
 
